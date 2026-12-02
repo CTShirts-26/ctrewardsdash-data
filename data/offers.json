@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T11:33:03.399Z",
+    "lastUpdated": "2026-12-02T15:23:37.710Z",
     "updatedBy": "CT Rewards Studio",
-    "version": 18
+    "version": 19
   },
   "OFFER_CONFIGS": [
     {
@@ -829,7 +829,7 @@
       "customQualifiers": [
         {
           "attr": "dm_UOC3",
-          "operator": "equals",
+          "operator": "contains",
           "value": "XJYC"
         }
       ],
