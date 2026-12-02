@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T11:24:45.101Z",
+    "lastUpdated": "2026-12-02T11:30:08.444Z",
     "updatedBy": "CT Rewards Studio",
-    "version": 16
+    "version": 17
   },
   "OFFER_CONFIGS": [
     {
@@ -860,6 +860,35 @@
           "attr": "dm_UOC3",
           "operator": "equals",
           "value": "XKY7"
+        }
+      ],
+      "customQualifierLogic": "and",
+      "customUocAttr": "dm_UOC3",
+      "customUocMode": "attr",
+      "srcType": "custom"
+    },
+    {
+      "id": "CT-J2EAYK",
+      "sites": [
+        "US"
+      ],
+      "campaign": "US Nursery SS27 NWLM A",
+      "offerTitle": "$75 Off - Exclusive Reward",
+      "offerDescription": "Enjoy $75 off with no minimum spend ",
+      "offerText": "$75 Off",
+      "subText": "No minimum spend",
+      "bannerEnabled": true,
+      "bannerText": "$75 off - Exclusive Reward",
+      "terms": "Terms and Conditions: Quote offer code over the phone or apply offer code in bag at charlestyrwhitt.com. Clearance/sale items, gift cards, gift boxes, shipping costs and alterations are excluded from this offer. It cannot be used in conjunction with other discounts, vouchers, or cash-back/rebates.  Redeemable once. We reserve the right to amend this offer at any time. For standard terms and conditions, please see our website.",
+      "contact": "Daniel",
+      "suppDates": "",
+      "startAt": "2027-01-25T00:00:00Z",
+      "endAt": "2027-07-25T23:59:59Z",
+      "customQualifiers": [
+        {
+          "attr": "dm_UOC3",
+          "operator": "equals",
+          "value": "XJX2"
         }
       ],
       "customQualifierLogic": "and",
