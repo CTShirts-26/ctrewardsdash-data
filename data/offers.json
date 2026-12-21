@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T16:34:42.433Z",
+    "lastUpdated": "2026-12-21T16:38:01.944Z",
     "updatedBy": "CT Rewards Studio",
-    "version": 24
+    "version": 25
   },
   "OFFER_CONFIGS": [
     {
@@ -1730,6 +1730,28 @@
       "prefixes": [
         "XHX3",
         "XHX4"
+      ]
+    },
+    {
+      "id": "CT-FBEFUN",
+      "sites": [
+        "AU"
+      ],
+      "campaign": "SS27 AUS WLM B2/N - 25% Off",
+      "offerTitle": "Exclusive Reward",
+      "offerDescription": "Enjoy 25% Off your next order with no minimum spend. ",
+      "offerText": "25% Off",
+      "subText": "No minimum spend",
+      "bannerEnabled": true,
+      "bannerText": "25% Off - Exclusive Reward",
+      "terms": "This offer ends at 23:59 (AEST) on February 21, 2027. Quote offer code over the phone or apply offer code in bag at charlestyrwhitt.com. Clearance/sale items, gift cards, gift boxes, shipping costs and alterations are excluded from this offer. It cannot be used in conjunction with other discounts, vouchers, or cash-back/rebates.  Redeemable once. We reserve the right to amend this offer at any time. For standard terms and conditions, please see our website.",
+      "contact": "Cale Shumway",
+      "suppDates": "",
+      "startAt": "2027-01-25T00:00:00Z",
+      "endAt": "2027-02-21T23:59:59Z",
+      "prefixes": [
+        "XHX6",
+        "XHX7"
       ]
     }
   ],
