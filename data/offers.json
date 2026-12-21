@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T16:26:28.855Z",
+    "lastUpdated": "2026-12-21T16:28:15.169Z",
     "updatedBy": "CT Rewards Studio",
-    "version": 22
+    "version": 23
   },
   "OFFER_CONFIGS": [
     {
@@ -1112,22 +1112,22 @@
       "dmVersion": "dm"
     },
     "USSS27WLA2": {
-      "id": "CT-4REVG3",
+      "id": "CT-43TNLZ",
       "sites": [
         "US"
       ],
-      "campaign": "SS27 US WLM A2 - $75 Off",
+      "campaign": "SS27 WLM B - $75 Off $150+",
       "offerTitle": "Exclusive Reward",
-      "offerDescription": "Enjoy $75 Off your next order with no minimum spend. ",
-      "offerText": "$75 Off",
-      "subText": "No minimum spend",
+      "offerDescription": "Enjoy $75 Off any order over $150",
+      "offerText": "$75 Off $150+",
+      "subText": "$150 minumum spend",
       "bannerEnabled": true,
-      "bannerText": "$75 Off - Exclusive Reward",
-      "terms": "This offer ends at 11:59PM (PST) on February 21, 2027. Quote offer code in store, over the phone or apply offer code in bag at charlestyrwhitt.com. Clearance/sale items, gift cards, gift boxes, shipping costs and alterations are excluded from this offer. Includes custom shirts. It cannot be used in conjunction with other discounts, vouchers, or cash-back/rebates.  Redeemable once. We reserve the right to amend this offer at any time. For standard terms and conditions, please see our website.",
+      "bannerText": "$75 Off $150+ — Exclusive Reward",
+      "terms": "This offer ends at 11:59PM (PST) on February 21, 2027. Minimum spend of $150 required to unlock offer. Quote offer code in store, over the phone or apply offer code in bag at charlestyrwhitt.com. Clearance/sale items, gift cards, gift boxes, shipping costs and alterations are excluded from this offer. Includes custom shirts. It cannot be used in conjunction with other discounts, vouchers, or cash-back/rebates.  Redeemable once. We reserve the right to amend this offer at any time. For standard terms and conditions, please see our website.",
       "contact": "Cale Shumway",
       "suppDates": "",
       "startAt": "2027-01-25T00:00:00Z",
-      "endAt": "2027-02-25T23:59:59Z",
+      "endAt": "2027-02-21T23:59:59Z",
       "dmVersion": "dm"
     }
   },
